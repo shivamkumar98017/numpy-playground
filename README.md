@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="https://numpy.org/images/logo.svg" alt="NumPy" width="180">
-</p>
-
-<h1 align="center">NumPy Playground</h1>
+# NumPy Playground
 
 <p align="center">
   <b>A structured, progressive practice repository for mastering NumPy</b><br>
@@ -37,7 +33,7 @@ Follow this exact sequence for the best results:
 
 ## Overview
 
-This repository contains carefully sequenced Jupyter notebooks that take a learner from basic array creation to practical numerical problem-solving.  
+This repository contains carefully sequenced Jupyter notebooks that take a learner from basic array creation to practical numerical problem-solving.
 The focus is on **conceptual clarity + hands-on fluency**, not just syntax memorization.
 
 Every notebook is designed so that a serious student can demonstrate:
@@ -136,20 +132,7 @@ Teachers and admission committees can clearly see:
 
 ## Author
 
-<p align="center">
-  <img src="https://avatars.githubusercontent.com/u/318993960?v=4" width="120" height="120" style="border-radius: 50%; border: 3px solid #e1e4e8;" alt="Shivam Kumar"/>
-</p>
+**Shivam Kumar**
+AI & Data Science | Cybersecurity
 
-<p align="center">
-  <b>Shivam Kumar</b><br>
-  AI/ML Engineer • Cybersecurity Enthusiast<br>
-  Motihari, Bihar
-</p>
-
-<p align="center">
-  <a href="https://github.com/shivamkumar98017">GitHub</a> •
-  <a href="https://www.instagram.com/shivamkumar98017/">Instagram</a> •
-  <a href="https://www.linkedin.com/in/shivam-kumar-b24677431/">LinkedIn</a> •
-  <a href="https://x.com/shivamk344007">X</a> •
-  <a href="mailto:shivamk34442@gmail.com">Email</a>
-</p>
+[GitHub](https://github.com/shivamkumar98017) · [LinkedIn](https://www.linkedin.com/in/shivam-kumar-b24677431/) · [Instagram](https://www.instagram.com/shivamkumar98017/)
