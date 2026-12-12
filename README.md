@@ -153,3 +153,26 @@ Teachers and admission committees can clearly see:
   <a href="https://x.com/shivamk344007">X</a> •
   <a href="mailto:shivamk34442@gmail.com">Email</a>
 </p>
+
+
+## Practice Method
+
+To get the most from the notebooks:
+
+1. Run each example and inspect array shape, dimensions, and data type.
+2. Predict the output before running indexing, slicing, and broadcasting operations.
+3. Rework practice questions using vectorized NumPy operations.
+4. Test arrays with different shapes and data types to understand edge cases.
+5. Finish with the revision notebook and case study.
+
+### Concepts to Pay Attention To
+
+- Shape compatibility during broadcasting
+- The difference between a view and a copy when modifying arrays
+- Axis-based aggregation
+- Reproducible random results using seeds
+- Choosing vectorized operations instead of unnecessary Python loops
+
+### Continue the Data Track
+
+Move on to [Pandas EDA Practice](https://github.com/shivamkumar98017/Pandas-EDA-Practice), then [Feature Engineering](https://github.com/shivamkumar98017/Feature-Engineering).
