@@ -150,19 +150,11 @@ flowchart TD
 
 ## What I Practised & Learned
 
-The dedicated practice and revision notebooks apply NumPy to numerical problems and small real-world-style datasets. They demonstrate practice with:
+I used NumPy to work through numerical tasks that would become repetitive if I handled each value one by one. The practice datasets included bank transactions, factory production, inventory, temperatures, employee performance, loans, delivery distances, and sales campaigns. I used array operations to filter values, calculate summaries, and apply threshold-based labels.
 
-- Creating arrays and checking `ndim`, `shape`, `size`, and `dtype`.
-- Selecting values with indexing, slicing, boolean masks, and compound conditions.
-- Performing vectorized arithmetic and using `np.where()` for rule-based classification.
-- Calculating totals, averages, medians, minimums, maximums, variance, standard deviation, and deviations from the mean.
-- Using `axis` to calculate row-wise and column-wise summaries.
-- Reshaping and flattening arrays, and combining arrays with `concatenate()`, `hstack()`, and `vstack()`.
-- Working with random values, `np.random.choice()`, and `np.random.seed()` for reproducible examples.
-- Analysing example datasets involving bank transactions, factory production, inventory, temperatures, employee performance, loans, delivery distances, and sales campaigns.
-- Applying threshold-based labels, filtering, percentages, and top/bottom value selection to numerical data.
+One idea that became clearer through these exercises was **vectorisation**: instead of writing a loop for every calculation, I can often apply an operation to an entire array. I also practised boolean masks and compound conditions, `np.where()`, row-wise and column-wise calculations with `axis`, and combining or reshaping arrays.
 
-The practice work focuses on solving problems with array operations rather than relying on manual element-by-element calculations.
+The practical takeaway was learning to inspect an array's shape and dimensions first, then choose the right operation for the task.
 
 ## Author
 
