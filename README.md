@@ -150,11 +150,11 @@ flowchart TD
 
 ## What I Practised & Learned
 
-I used NumPy to work through numerical tasks that would become repetitive if I handled each value one by one. The practice datasets included bank transactions, factory production, inventory, temperatures, employee performance, loans, delivery distances, and sales campaigns. I used array operations to filter values, calculate summaries, and apply threshold-based labels.
+I practised using NumPy arrays for numerical tasks involving transactions, production, inventory, temperatures, employee performance, loans, delivery distances, and sales-style examples. I worked with array creation and inspection, indexing and slicing, boolean masks, vectorised arithmetic, conditional selection, aggregations, reshaping, and combining arrays. I also used random sampling and seeds to make practice examples reproducible.
 
-One idea that became clearer through these exercises was **vectorisation**: instead of writing a loop for every calculation, I can often apply an operation to an entire array. I also practised boolean masks and compound conditions, `np.where()`, row-wise and column-wise calculations with `axis`, and combining or reshaping arrays.
+**What I understood:** NumPy becomes especially useful when an operation applies to many values in the same way. Vectorised expressions and boolean masks let me calculate or filter whole arrays without manually writing an element-by-element loop. I also learned that `axis` changes the question being answered: a row-wise summary and a column-wise summary are not interchangeable. Checking `shape`, `ndim`, and `dtype` before operating on an array helps prevent shape and type confusion.
 
-The practical takeaway was learning to inspect an array's shape and dimensions first, then choose the right operation for the task.
+**What challenged me:** Thinking carefully about dimensions and the meaning of each result. An expression can run successfully and still answer the wrong question if I aggregate along the wrong axis or combine arrays with incompatible shapes. My next step is to explain the expected shape before each transformation and verify the output with a small hand-checkable example.
 
 ## Author
 
