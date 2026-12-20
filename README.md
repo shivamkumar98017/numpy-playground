@@ -136,6 +136,18 @@ Teachers and admission committees can clearly see:
 
 ---
 
+## Learning Map
+
+```mermaid
+flowchart TD
+ A["Array Creation"] --> B["Shape, Size & Dimensions"]
+ B --> C["Indexing & Slicing"]
+ C --> D["Vectorized Operations"]
+ D --> E["Aggregations & Statistics"]
+ E --> F["Stacking & Random"]
+ F --> G["Revision & Case Study"]
+```
+
 ## What I Practised & Learned
 
 The dedicated practice and revision notebooks apply NumPy to numerical problems and small real-world-style datasets. They demonstrate practice with:
